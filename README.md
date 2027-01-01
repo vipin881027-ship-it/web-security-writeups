@@ -8,7 +8,8 @@ Sanitized lab notes and vulnerability breakdowns from authorized practice platfo
 | :- | :--- | :--- | :--- | :--- |
 | 01 | TryHackMe | Offensive Security Intro | Completed | `dirb` enumeration & unprotected admin transfer flow |
 | 02 | TryHackMe | Defensive Security Intro | Completed | Alert triage, IP `32.122.195.63` block & containment |
-| 03 | TryHackMe | [Room 3 Name] | Planned | Pending screenshots/notes |
+| 03 | TryHackMe | Careers in Cyber Security | Completed | Roles, non-degree entry paths, critical infra impact & careers quiz |
+
 | 04 | TryHackMe | [Room 4 Name] | Planned | Pending screenshots/notes |
 | 05 | TryHackMe | [Room 5 Name] | Planned | Pending screenshots/notes |
 
