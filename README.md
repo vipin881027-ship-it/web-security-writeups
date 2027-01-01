@@ -30,3 +30,11 @@ Sanitized lab notes and vulnerability breakdowns from authorized practice platfo
 - **Findings:** Source IP `32.122.195.63` ne `/backup`, `/login`, aur `/admin` try kiya (0 successful entries).
 - **Response:** IP block, rate-limiting/slowdown, aur protection enable karke `THM{threat_stopped}` verify kiya.
 - **Key Takeaway:** Defenders "hack back" nahi karte—monitor, isolate, block, aur harden karte hain.
+
+### 03. Careers in Cyber Security — TryHackMe
+- **Difficulty:** Intro / Guided (Tasks 1–6, 100% completed)
+- **Summary:** Cybersecurity roles, compensation expectations, critical infrastructure protection, aur careers quiz ka overview.
+- **Key Takeaways:**
+  - Mandatory CS degree ke bina bhi skills, practice, aur certifications se entry possible hai.
+  - Critical sectors (hospitals, banks, power grids, factories) ko defend karna real-world impact rakhta hai.
+  - Apne mindset ke hisaab se role choose karke careers quiz complete kiya.
